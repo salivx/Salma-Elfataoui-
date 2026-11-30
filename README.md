@@ -35,7 +35,7 @@ Touche `d` : mode debug (vecteurs, zones de perception) dans les sketches qui le
 ## Applications
 
 <!-- AUTO:PROJECTS:START -->
-10 application(s) détectée(s) (tout dossier contenant un `index.html`).
+11 application(s) détectée(s) (tout dossier contenant un `index.html`).
 
 | Dossier | Description | Classes (→ parente) | Comportements implémentés |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Touche `d` : mode debug (vecteurs, zones de perception) dans les sketches qui le
 | [5-VaisseauxArcEnCiel](5-VaisseauxArcEnCiel/) | Vaisseaux arc-en-ciel — Vaisseaux (`Ship extends Vehicle`) en errance, réglables depuis un panneau repliable (nombre 1–200, vitesse max, accélération max) ; touche D / case à cocher synchronisées pour le debug (vecteurs vitesse en rouge) ; halo radial arc-en-ciel (`RainbowGradient extends Vehicle`) qui suit la souris avec `arrive()`, entièrement réglable. Spécification : `1-Specification.md`. | `ControlPanel`, `RainbowGradient → Vehicle`, `Ship → Vehicle`, `Vehicle` | `seek`, `flee`, `arrive`, `pursue`, `evade`, `wander`, `avoid`, `boundaries`, `separate`, `align`, `cohesion`, `flock` |
 | [6-SnakeIO](6-SnakeIO/) | Snake.io — Jeu façon slither.io entièrement construit sur les steering behaviors : la tête du joueur fait un `seek()` vers la souris, chaque anneau (`Segment extends Vehicle`) suit le précédent avec `arrive()`, les bots (`BotSnake`) combinent `contain`, `avoid`, `evade`, poursuite, `seek` et `wander` par priorités, la nourriture est aspirée par `seek()`, la caméra suit par `arrive()`. Un texte géant animé (`TextFood`, points qui rejoignent leur lettre avec `arrive()`) se mange pour grandir et se reforme. Menu, pause, fin de partie, classement, mini-carte, boost, et mode debug (touche D + panneau de réglages). Spécification : `1-Specification.md`. | `AnimatedText`, `BotSnake → Snake`, `Camera → Vehicle`, `ControlPanel`, `Food → Vehicle`, `Game`, `GameOverScreen`, `Hud`, `Menu`, `PauseScreen`, `PlayerSnake → Snake`, `ScorePopup → Vehicle`, `Segment → Vehicle`, `Snake → Vehicle`, `TextFood → Food`, `Vehicle` | `hide`, `seek`, `flee`, `arrive`, `pursue`, `evade`, `wander`, `avoid`, `boundaries`, `contain`, `separate`, `align`, `cohesion`, `flock` |
 | [7-NeuroRace](7-NeuroRace/) | NeuroRace — Jeu de course en 3D néon contre 5 androïdes pilotés par des réseaux de neurones (neuro-évolution, comme `9-VoitureSuitCircuit`). | `BoostPad → Vehicle`, `Boundary`, `Building → Vehicle`, `CameraRig → Vehicle`, `ControlPanel`, `DataShard → Vehicle`, `Game`, `GlitchField → Vehicle`, `Hud`, `LabScreen`, `Menu`, `NeuralNetwork`, `NeuroSettings`, `Obstacle → Vehicle`, `Particle → Vehicle`, `PauseScreen`, `PlayerRunner → Runner`, `Population`, `Ray`, `Renderer3D`, `ResultsScreen`, `Runner → Vehicle`, `ScorePopup → Vehicle`, `Track`, `Vehicle`, `WallSegment` | `follow`, `hide`, `seek`, `flee`, `arrive`, `pursue`, `pursuePerfect`, `evade`, `wander`, `avoid`, `boundaries`, `separate`, `align`, `cohesion`, `flock` |
+| [8-NuitDesViperes](8-NuitDesViperes/) | La Nuit des Vipères — Jeu d'horreur en 3D : on guide une nuée de vipères contre les morts dans la cour d'un manoir hanté, jusqu'à l'aube. | `Ame → Vehicle`, `Amelioration`, `Brasero → Vehicle`, `Brume → Vehicle`, `CameraParallaxe → Vehicle`, `CameraSuivi → Vehicle`, `ChauveSouris → Vehicle`, `Chemin`, `Corbeau → Vehicle`, `Crane → Vehicle`, `Crypte`, `Decor3D`, `DecorMarais → Decor3D`, `Difficulte`, `Ectoplasme → Vehicle`, `Ennemi → Vehicle`, `Espece`, `FeuFollet → Vehicle`, `FeuMenteur → Vehicle`, `Freux → Vehicle`, `GestionnaireEvenements`, `Goule → Vehicle`, `Goutte → Vehicle`, `GrilleSpatiale`, `Grimoire`, `Interface`, `Lanterne → Vehicle`, `Leurre → Vehicle`, `Lieu`, `MainZombie → Obstacle`, `Meteo`, `Missile → Vehicle`, `NappeBrume → Vehicle`, `Niveau`, `Objet → Vehicle`, `Obstacle → Vehicle`, `Obus → Vehicle`, `Onde → Vehicle`, `PanneauReglages`, `Particule → Vehicle`, `Partie`, `PartieInvasion → Partie`, `PartieMonde → PartieInvasion`, `Penitent → Vehicle`, `Regard → Vehicle`, `Sauvegarde`, `Sons`, `Sorciere → Vehicle`, `Sort → Vehicle`, `Sortileges`, `Statue → Vehicle`, `TexteFlottant → Vehicle`, `Vehicle`, `Vipere → Vehicle`, `Vortex → Vehicle` | `seek`, `flee`, `arrive`, `pursue`, `evade`, `wander`, `avoid`, `boundaries`, `follow`, `separate`, `align`, `cohesion`, `followLeader` |
 <!-- AUTO:PROJECTS:END -->
 
 ## Conformité à l'architecture
@@ -74,7 +75,7 @@ Touche `d` : mode debug (vecteurs, zones de perception) dans les sketches qui le
 ## Historique récent
 
 <!-- AUTO:HISTORY:START -->
-- 2026-11-24 — Remplace SNAKE.IO par SALMA dans le texte animé (salivx)
+- 2026-11-25 — Ajoute 7-NeuroRace : course 3D contre des IA à réseau de neurones (salivx)
 <!-- AUTO:HISTORY:END -->
 
 ---

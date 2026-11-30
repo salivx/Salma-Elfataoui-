@@ -11,7 +11,7 @@ journal.
 
 - **Dernière mise à jour :** 2026-11-25 — Claude Code (Claude Opus 5.5)
 - **Branche :** `main`
-- **Dernière application créée :** `7-NeuroRace/` (course 3D néon contre des IA à réseau de
+- **Dernière application créée :** `8-NuitDesViperes/` (jeu d'horreur 3D, nuée de vipères). Avant : `7-NeuroRace/` (course 3D néon contre des IA à réseau de
   neurones, d'après `9-VoitureSuitCircuit` du cours). Spécification `7-NeuroRace/1-Specification.md`,
   tâches 1 (jeu) et 2 (menu « Réseau neuronal ») **faites et testées** (Chrome headless : menu,
   course, 3 caméras, pause, résultats, Labo IA, réglages, debug ; aucune erreur JS).
@@ -110,6 +110,12 @@ journal.
 ---
 
 ## Journal des sessions (le plus récent en haut)
+
+### 2026-11-30 — Claude (Claude Opus 5.5) — 8-NuitDesViperes ajouté
+- Ajout du jeu « La Nuit des Vipères » (horreur 3D, nuée de vipères contre les morts) dans `8-NuitDesViperes/`.
+- Le jeu n'existait qu'en un seul fichier HTML : il a été redécoupé en un fichier par classe (56 classes + `sketch.js`), fichiers nommés comme les classes.
+- Testé dans Chrome headless : menu, grimoire, partie 3D, aucune erreur console.
+- Piège : il utilise p5.js 1.9.4 (embarqué dans `8-NuitDesViperes/libraries/`), pas la 1.7.0 du template.
 
 ### 2026-11-25 — Claude Code (Claude Opus 5.5) — 7-NeuroRace, tâches 1 et 2
 - Fait : jeu de course 3D (menu, pause, résultats, record, classement, 3 caméras V, cerveau du
